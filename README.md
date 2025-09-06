@@ -1,8 +1,6 @@
-# 🚀 Create Restaurant QR Platform - Step by Step
+## Complete Setup Guide
 
-## 🎯 Complete Setup Guide (30 minutes)
-
-### Step 1: Create Next.js Project (5 minutes)
+### Step 1: Create Next.js Project
 
 ```bash
 # Create the project with all recommended options
@@ -24,7 +22,7 @@ cd restaurant-qr-platform
 - ✅ Src directory structure
 - ✅ Import aliases (@/components, @/lib, etc.)
 
-### Step 2: Install Essential Dependencies (3 minutes)
+### Step 2: Install Essential Dependencies
 
 ```bash
 # Core dependencies for our platform
@@ -34,7 +32,7 @@ npm install @supabase/supabase-js @supabase/ssr zod react-hook-form @hookform/re
 npm install stripe @stripe/stripe-js
 
 # UI components and utilities
-npm install @radix-ui/react-dropdown-menu @radix-ui/react-dialog @radix-ui/react-toast
+npm install stripe @stripe/stripe-js
 
 # Internationalization
 npm install react-i18next i18next i18next-browser-languagedetector
@@ -46,11 +44,11 @@ npm install qrcode @types/qrcode
 npm install -D @types/node
 ```
 
-### Step 3: Initialize Shadcn/ui (2 minutes)
+### Step 3: Initialize Shadcn/ui
 
 ```bash
 # Initialize shadcn/ui
-npx shadcn-ui@latest init
+npx shadcn@latest init
 
 # When prompted, choose:
 # ✅ TypeScript: Yes
@@ -63,7 +61,7 @@ npx shadcn-ui@latest init
 npx shadcn-ui@latest add button input card form label textarea select dropdown-menu dialog toast
 ```
 
-### Step 4: Set Up Supabase (5 minutes)
+### Step 4: Set Up Supabase
 
 ```bash
 # Install Supabase CLI (if not already installed)
@@ -79,7 +77,7 @@ npx supabase login
 npx supabase link --project-ref YOUR_PROJECT_REF
 ```
 
-### Step 5: Create Environment Variables (2 minutes)
+### Step 5: Create Environment Variables
 
 Create `.env.local` file:
 ```bash
@@ -107,7 +105,7 @@ NEXTAUTH_URL=http://localhost:3000
 NEXT_PUBLIC_APP_URL=http://localhost:3000
 ```
 
-### Step 6: Create Initial Project Structure (5 minutes)
+### Step 6: Create Initial Project Structure
 
 ```bash
 # Create essential directories
